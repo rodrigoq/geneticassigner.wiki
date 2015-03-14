@@ -1,5 +1,5 @@
 To use the application you should give it some data to process, so it can make the assignments of the students to the courses.
-You need to create two files, one for the courses and one for the students. Both are simple comma separated files. The file name can be anything you want, you have to set up the file names in the [configuration file](Configuration.md) before starting the program.
+You need to create two files, one for the courses and one for the students. Both are simple comma separated files. The file name can be anything you want, you have to set up the file names in the [configuration file](https://github.com/rodrigoq/geneticassigner/blob/master/GeneticAssigner/App.config) before starting the program.
 
 
 # Courses file description #
@@ -23,7 +23,7 @@ id;description;places
 ...
 ```
 
-An example file can be found in the code at http://code.google.com/p/geneticassigner/source/browse/trunk/GeneticAssigner/courses.txt
+An example file can be found in the code at https://github.com/rodrigoq/geneticassigner/blob/master/SampleFiles/courses.txt
 
 
 # Students file description #
@@ -49,4 +49,4 @@ id;description;option1[;option2;option3;option4;option5]
 ```
 
 
-An example file can be found in the code at http://code.google.com/p/geneticassigner/source/browse/trunk/GeneticAssigner/students.txt
+An example file can be found in the code at https://github.com/rodrigoq/geneticassigner/blob/master/SampleFiles/students.txt
